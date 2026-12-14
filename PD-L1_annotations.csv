@@ -1,0 +1,3 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|Q9NZQ7|PD1L1_HUMAN,eukaryota,SIGNAL,1,18,UNKNOWN,https://www.uniprot.org/uniprotkb/Q9NZQ7/entry;full_sequence,SIGNAL; TM and topology: ECO:0000255 (sequence analysis)
+sp|Q9NZQ7|PD1L1_HUMAN,eukaryota,TM,239,259,C,https://www.uniprot.org/uniprotkb/Q9NZQ7/entry;full_sequence,SIGNAL; TM and topology: ECO:0000255 (sequence analysis)

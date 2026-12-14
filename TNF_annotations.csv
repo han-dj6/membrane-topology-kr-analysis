@@ -1,0 +1,2 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P01375|TNFA_HUMAN,eukaryota,TM,36,56,N,https://www.uniprot.org/uniprotkb/P01375/entry;full_sequence,TM and topology: ECO:0000255 (sequence analysis)

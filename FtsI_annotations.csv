@@ -1,0 +1,2 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P0AD68|FTSI_ECOLI,bacteria,TM,19,39,N,https://www.uniprot.org/uniprotkb/P0AD68/entry;full_sequence;retrieved=2026-11-15,TM: ECO:0000255|HAMAP-Rule:MF_02080; topology: ECO:0000269|PubMed:2677607

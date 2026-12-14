@@ -1,0 +1,8 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P02945|BACR_HALSA,archaea,TM,23,42,C,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,57,75,N,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,93,109,C,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,121,140,N,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,148,167,C,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,186,204,N,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W
+sp|P02945|BACR_HALSA,archaea,TM,217,236,C,https://www.uniprot.org/uniprotkb/P02945/entry;full_sequence;retrieved=2026-11-15,ECO:0000269|PubMed:10452895;ECO:0000269|PubMed:28008064;ECO:0007744|PDB:1C3W

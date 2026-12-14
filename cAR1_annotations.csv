@@ -1,0 +1,8 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P13773|CAR1_DICDI,eukaryota,TM,14,33,C,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,48,68,N,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,84,109,C,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,121,139,N,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,163,181,C,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,206,224,N,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)
+sp|P13773|CAR1_DICDI,eukaryota,TM,236,260,C,https://www.uniprot.org/uniprotkb/P13773/entry;full_sequence;retrieved=2026-11-15,ECO:0000255 (sequence analysis)

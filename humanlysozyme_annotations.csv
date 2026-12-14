@@ -1,0 +1,2 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P61626|LYSC_HUMAN,eukaryota,SIGNAL,1,18,UNKNOWN,https://www.uniprot.org/uniprotkb/P61626/entry;full_sequence,SIGNAL: ECO:0000269|PubMed:11946553;PubMed:11946554;PubMed:25946035;PubMed:5168859;PubMed:5284421

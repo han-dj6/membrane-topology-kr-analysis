@@ -1,0 +1,13 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+sp|P02920|LACY_ECOLI,bacteria,TM,8,34,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,42,70,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,75,100,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,105,129,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,141,163,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,167,186,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,221,249,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,254,278,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,289,308,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,312,334,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,347,374,N,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
+sp|P02920|LACY_ECOLI,bacteria,TM,378,398,C,https://www.uniprot.org/uniprotkb/P02920/entry;full_sequence,Topology: ECO:0000269|PubMed:2164211; TM coordinates: UniProt TRANSMEM annotation
