@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+sp|P13773|CAR1_DICDI,eukaryota,candidate_centers,10,6,1,0,1,0,4,0
+sp|P13773|CAR1_DICDI,eukaryota,candidate_centers,15,6,1,0,1,0,4,0
+sp|P13773|CAR1_DICDI,eukaryota,candidate_centers,20,6,1,0,1,0,4,0
+sp|P13773|CAR1_DICDI,eukaryota,annotated,10,7,5,0,2,0,0,0
+sp|P13773|CAR1_DICDI,eukaryota,annotated,15,7,6,0,1,0,0,0
+sp|P13773|CAR1_DICDI,eukaryota,annotated,20,7,7,0,0,0,0,0

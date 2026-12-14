@@ -1,0 +1,2 @@
+﻿plot_prefix,protein_id,sequence_length,group,window_size,candidate_count,annotated_tm_count
+protein_001,sp|P13773|CAR1_DICDI,392,eukaryota,19,6,7

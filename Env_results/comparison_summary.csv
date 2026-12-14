@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+sp|P04578|ENV_HV1H2,virus,candidate_centers,10,3,1,0,0,0,2,0
+sp|P04578|ENV_HV1H2,virus,candidate_centers,15,3,1,0,0,0,2,0
+sp|P04578|ENV_HV1H2,virus,candidate_centers,20,3,1,0,0,0,2,0
+sp|P04578|ENV_HV1H2,virus,annotated,10,1,1,0,0,0,0,0
+sp|P04578|ENV_HV1H2,virus,annotated,15,1,1,0,0,0,0,0
+sp|P04578|ENV_HV1H2,virus,annotated,20,1,1,0,0,0,0,0

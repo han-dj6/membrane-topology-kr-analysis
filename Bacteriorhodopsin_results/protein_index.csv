@@ -1,0 +1,2 @@
+﻿plot_prefix,protein_id,sequence_length,group,window_size,candidate_count,annotated_tm_count
+protein_001,sp|P02945|BACR_HALSA,262,archaea,19,6,7

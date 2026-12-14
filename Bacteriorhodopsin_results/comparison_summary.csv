@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+sp|P02945|BACR_HALSA,archaea,candidate_centers,10,6,2,0,2,0,2,0
+sp|P02945|BACR_HALSA,archaea,candidate_centers,15,6,1,1,2,0,2,0
+sp|P02945|BACR_HALSA,archaea,candidate_centers,20,6,2,1,1,0,2,0
+sp|P02945|BACR_HALSA,archaea,annotated,10,7,3,1,3,0,0,0
+sp|P02945|BACR_HALSA,archaea,annotated,15,7,4,1,2,0,0,0
+sp|P02945|BACR_HALSA,archaea,annotated,20,7,5,1,1,0,0,0

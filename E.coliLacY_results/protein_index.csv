@@ -1,0 +1,2 @@
+﻿plot_prefix,protein_id,sequence_length,group,window_size,candidate_count,annotated_tm_count
+protein_001,sp|P02920|LACY_ECOLI,417,bacteria,19,14,12

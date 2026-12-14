@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "E.coliLacY.fasta",
+      "sha256": "e33d403c061bc759d127a251dc30afbc5aafd6749dbffd1189ab6d6b5d6fb433"
+    },
+    {
+      "path": "E.coliLacY_hydropathy.csv",
+      "sha256": "b13c6304cfa5f2d22659c17e1e0cc26b9c9db7dc0516594e7a69aa9e0cbbfa7f"
+    },
+    {
+      "path": "E.coliLacY_annotations.csv",
+      "sha256": "18f49f8cc8e890ea111940dfdfe1886a62a6a4b62b91a17e9e61478c79d32984"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

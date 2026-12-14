@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+sp|P0AD68|FTSI_ECOLI,bacteria,candidate_centers,10,1,1,0,0,0,0,0
+sp|P0AD68|FTSI_ECOLI,bacteria,candidate_centers,15,1,1,0,0,0,0,0
+sp|P0AD68|FTSI_ECOLI,bacteria,candidate_centers,20,1,1,0,0,0,0,0
+sp|P0AD68|FTSI_ECOLI,bacteria,annotated,10,1,1,0,0,0,0,0
+sp|P0AD68|FTSI_ECOLI,bacteria,annotated,15,1,1,0,0,0,0,0
+sp|P0AD68|FTSI_ECOLI,bacteria,annotated,20,1,1,0,0,0,0,0

@@ -1,0 +1,2 @@
+﻿plot_prefix,protein_id,sequence_length,group,window_size,candidate_count,annotated_tm_count
+protein_001,sp|P0AD68|FTSI_ECOLI,588,bacteria,19,1,1

@@ -1,0 +1,2 @@
+﻿plot_prefix,protein_id,sequence_length,group,window_size,candidate_count,annotated_tm_count
+protein_001,sp|Q9NZQ7|PD1L1_HUMAN,290,eukaryota,19,2,1

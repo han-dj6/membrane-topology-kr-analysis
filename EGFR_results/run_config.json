@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "EGFR.fasta",
+      "sha256": "1bf56f6bd97759d619819f08864ce22ab291192e1b2ec0babd3d7f54c11836f3"
+    },
+    {
+      "path": "EGFR_hydropathy.csv",
+      "sha256": "276b384992f4a3012e4088b89313dd3762d8ae2052882f42468bf33921cf0eec"
+    },
+    {
+      "path": "EGFR_annotations.csv",
+      "sha256": "89e03ee4f9700af5fdcc7bba9334074cd82569b2a3e2592b1799b3810db08b8c"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

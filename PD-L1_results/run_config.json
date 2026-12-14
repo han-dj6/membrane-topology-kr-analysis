@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "PD-L1.fasta",
+      "sha256": "0ba00838b523d73ade142e26f69b6651a5372faddc797152d1a413721f8479be"
+    },
+    {
+      "path": "PD-L1_hydropathy.csv",
+      "sha256": "e81f0a7ce0fa9b538356b28d2279ee42a4e7da03f349b0ffef331e9400cb6b48"
+    },
+    {
+      "path": "PD-L1_annotations.csv",
+      "sha256": "b5b47e8c0865691ac63bb390cb48c9c2b2d045b996c1be79a715d7e3cdd3940f"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

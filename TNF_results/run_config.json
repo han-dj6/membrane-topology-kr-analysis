@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "TNF.fasta",
+      "sha256": "97cd460cd48def8aebdb14b50653bd2ae1f82e9a42a2fab3ed7b2d8f4a2b681c"
+    },
+    {
+      "path": "TNF_hydropathy.csv",
+      "sha256": "1748333bc218daaa7860be267c8ae4047468f88cf5e830fb3721fa948e9cc0d6"
+    },
+    {
+      "path": "TNF_annotations.csv",
+      "sha256": "76df44bfdd2f8d1dbed999d79f62f8861e80a34ad5070bd97dfcfed6224da9c5"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

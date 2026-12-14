@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "Env.fasta",
+      "sha256": "4aa19c6a392607d343249d58c050ddd2eee52f0a58d4904992d1d03bd046b820"
+    },
+    {
+      "path": "Env_hydropathy.csv",
+      "sha256": "298dc8b4a200b6ae385462d5d68ae2374edb1f7714146a26ea3ffcf910a3f67f"
+    },
+    {
+      "path": "Env_annotations.csv",
+      "sha256": "73a9662407e3bca467180312657b801bc2e3120bd1ebb6a269df3ddf3ff9bdfc"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

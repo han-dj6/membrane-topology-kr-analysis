@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "cAR1.fasta",
+      "sha256": "c2c5bc461bc2a3f0738de38b3c54134eba16055176399aac95b4ccb1f20be4c2"
+    },
+    {
+      "path": "cAR1_hydropathy.csv",
+      "sha256": "c0a4d578bbabfc2f5ed69767bf348276002b9e26cd16feed0e1f3bf1195e3f8b"
+    },
+    {
+      "path": "cAR1_annotations.csv",
+      "sha256": "b75f08ee8bb96642626447a912a8c5498561941ace0bc0d6d8847adf7338ce2f"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

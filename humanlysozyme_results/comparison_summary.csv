@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+sp|P61626|LYSC_HUMAN,eukaryota,candidate_centers,10,1,0,0,0,0,0,1
+sp|P61626|LYSC_HUMAN,eukaryota,candidate_centers,15,1,0,0,0,0,0,1
+sp|P61626|LYSC_HUMAN,eukaryota,candidate_centers,20,1,0,0,0,0,0,1
+sp|P61626|LYSC_HUMAN,eukaryota,annotated,10,0,0,0,0,0,0,0
+sp|P61626|LYSC_HUMAN,eukaryota,annotated,15,0,0,0,0,0,0,0
+sp|P61626|LYSC_HUMAN,eukaryota,annotated,20,0,0,0,0,0,0,0

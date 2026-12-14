@@ -1,0 +1,7 @@
+﻿protein_id,group,boundary_source,flank_requested,rows,MATCH,MISMATCH,UNDECIDED,INSUFFICIENT,NOT_COMPARABLE,EXCLUDED
+toy_artificial,artificial_not_a_taxon,candidate_centers,10,1,1,0,0,0,0,0
+toy_artificial,artificial_not_a_taxon,candidate_centers,15,1,1,0,0,0,0,0
+toy_artificial,artificial_not_a_taxon,candidate_centers,20,1,1,0,0,0,0,0
+toy_artificial,artificial_not_a_taxon,annotated,10,1,1,0,0,0,0,0
+toy_artificial,artificial_not_a_taxon,annotated,15,1,1,0,0,0,0,0
+toy_artificial,artificial_not_a_taxon,annotated,20,1,1,0,0,0,0,0

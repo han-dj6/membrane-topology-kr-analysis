@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "humanlysozyme.fasta",
+      "sha256": "659bfd700c364b5de8dd9886c56c610c80ff06c7e5180c51feba47d4226b4908"
+    },
+    {
+      "path": "humanlysozyme_hydropathy.csv",
+      "sha256": "93cba9241cacad02d8c96f647f92ac3bb0928d514a79c874cedb68e7a6f72599"
+    },
+    {
+      "path": "humanlysozyme_annotations.csv",
+      "sha256": "1ccd68f6525a1b37a8399c8798ea516bbed1b29402863e917e50762ae71d000e"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

@@ -1,0 +1,2 @@
+﻿protein_id,group,feature,start,end,cytoplasmic_side,source,evidence
+toy_artificial,artificial_not_a_taxon,TM,11,29,C,ARTIFICIAL_NOT_UNIPROT,Assigned for software demonstration; not experimental

@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "Bacteriorhodopsin.fasta",
+      "sha256": "53105535a051b2a339573761993dfae3fcacf2b75653fc403df218b04730ed9a"
+    },
+    {
+      "path": "Bacteriorhodopsin_hydropathy.csv",
+      "sha256": "bc25c820b16d783869ed045c4b594928e28ad975dbcc4ee2e84afd05602f9753"
+    },
+    {
+      "path": "Bacteriorhodopsin_annotations.csv",
+      "sha256": "76989060c6b01d0bf1a181efa015ef42f36f4b732b151e0155c77cb11a4733ed"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}

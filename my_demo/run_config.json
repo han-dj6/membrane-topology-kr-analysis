@@ -1,0 +1,27 @@
+{
+  "threshold": 1.6,
+  "comparison": "rounded CSV score > threshold",
+  "min_centers": 1,
+  "flanks": [
+    10,
+    15,
+    20
+  ],
+  "candidate_boundary": "thresholded centers; not actual helix boundary",
+  "signal_policy": "exclude candidate if any contributing window overlaps annotated SIGNAL",
+  "inputs": [
+    {
+      "path": "my_demo\\artificial_inputs\\demo.fasta",
+      "sha256": "2f26e59603400c81f66895a94c30303a25eb763ed3b19e80cd495f454fffd8c9"
+    },
+    {
+      "path": "my_demo\\artificial_inputs\\demo_windows.csv",
+      "sha256": "7113dc2e7855415b43cad8b7f06d2cee157d8b325246741d3245095767b2adb4"
+    },
+    {
+      "path": "my_demo\\artificial_inputs\\demo_annotations.csv",
+      "sha256": "e5b4e234d1d5ffa74bc80e1b24ececc9fa2f3880bf079ede8aa4eb5577a44b63"
+    }
+  ],
+  "warning": "Local KR counts only. No global topology constraint. No taxon-wide inference."
+}
